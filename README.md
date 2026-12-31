@@ -1,41 +1,55 @@
 <div align="center">
 
-# Hi, I'm Yavuz Selim Yılmaz
+<img src="docs/showcase/banner.svg" alt="Yavuz Selim Yılmaz — Backend development · Applied AI/ML · Open source" width="100%"/>
 
-**Software Engineering Student · Applied AI / ML · Backend Development**
+# Yavuz Selim Yılmaz
 
-I enjoy turning ideas into practical software, from machine learning experiments to APIs and full-stack applications.
+**Final-year Software Engineering student at Manisa Celal Bayar University · Expected graduation June 2027**
+
+![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?logo=github&logoColor=white)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=linkedin&logoColor=white)
+
+[LinkedIn](https://www.linkedin.com/in/yavuzselimyilmaz/) · [Selected projects](#selected-projects) · [Open source](#open-source)
 
 </div>
 
-## About me
+---
 
-- Final-year Software Engineering student, with a focus on applied machine learning, backend systems and open-source development.
-- Interested in building reliable APIs, evaluating ML models rigorously and making technical ideas usable through well-designed applications.
-- Open to software engineering and AI/ML internship opportunities.
+I build practical applications, backend services and research prototypes. My current interests include reliable APIs, testing, developer tooling and applying machine learning to real problems. I'm continuing to learn across these areas.
+
+**Available for a full-time software engineering internship (İME), February–June 2027.**
 
 ## Selected projects
 
-| Project | What it's about | Technologies |
-| :--- | :--- | :--- |
-| [CoinVisio](https://github.com/yavuz-yilmaz/coinvisio) | Market intelligence dashboard, edge APIs, authentication and Python analytics. | React, Cloudflare Workers, Python, Supabase |
-| [Pneumonia X-Ray CNN](https://github.com/yavuz-yilmaz/pneumonia-xray-cnn) | Research-only image classification with model evaluation, an inference API and interactive demo. | PyTorch, FastAPI, Streamlit |
-| [6Memorize](https://github.com/yavuz-yilmaz/6Memorize) | English vocabulary learning with spaced repetition, quizzes and progress tracking. | ASP.NET Core, EF Core, PostgreSQL |
-| [TinyHouses](https://github.com/yavuz-yilmaz/tinyhouses) | A booking platform with reservations, role-based features and a mock payment flow. | ASP.NET Core, Dapper, SQL Server |
-| [Human or AI](https://github.com/yavuz-yilmaz/humanorai) | Classical ML experiments for classifying human-written and AI-generated academic text. | Python, scikit-learn, TF-IDF |
+| Project | Focus | Stack |
+| :-- | :-- | :-- |
+| [**Statix**](https://github.com/yavuz-yilmaz/statix) | Static analysis, configurable quality scoring and safe fixes | Rust, Oxc, Rayon |
+| [**CoinVisio**](https://github.com/yavuz-yilmaz/coinvisio) | Market intelligence, edge APIs and Python analytics | React, Cloudflare Workers, Supabase |
+| [**Spotify Clone**](https://github.com/yavuz-yilmaz/spotify-clone-vbt-staj) | Internship team project; my role was backend development | .NET, PostgreSQL, Redis, SignalR, Docker |
+| [**Pneumonia X-Ray CNN**](https://github.com/yavuz-yilmaz/pneumonia-xray-cnn) | Research-only image classification with audited evaluation | PyTorch, FastAPI, Streamlit |
+| [**MSMS**](https://github.com/yavuz-yilmaz/msms) | Mentor/student platform and ML book-sales service (team project) | Node.js, React, Python, gRPC |
+| [**6Memorize**](https://github.com/yavuz-yilmaz/6Memorize) | Vocabulary practice, spaced repetition and progress | ASP.NET Core MVC, EF Core, PostgreSQL |
+
+Other projects: [TinyHouses](https://github.com/yavuz-yilmaz/tinyhouses) · [Human or AI?](https://github.com/yavuz-yilmaz/humanorai) · [Feelith](https://github.com/yavuz-yilmaz/Feelith) · [UAL](https://github.com/yavuz-yilmaz/UAL) · [MyCarValue](https://github.com/yavuz-yilmaz/MyCarValue).
 
 ## Open source
 
-- **[Haystack](https://github.com/deepset-ai/haystack)** — [Enabled mypy checks for agent tests](https://github.com/deepset-ai/haystack/pull/12761) (merged).
-- **[Open Code Review](https://github.com/alibaba/open-code-review)** — [Proposed Twig template support for the allowlist](https://github.com/alibaba/open-code-review/pull/1289) (open pull request).
+| Contribution | Details |
+| :-- | :-- |
+| [Haystack PR #12761](https://github.com/deepset-ai/haystack/pull/12761) | Enabled mypy checks for agent tests; merged. |
+| [OpenCodeReview PR #1289](https://github.com/alibaba/open-code-review/pull/1289) | Proposed Twig template support for the allowlist. |
 
-## Tech stack
+The upstream forks retain their original project documentation. Contributions are linked directly to their upstream pull requests.
+
+## Technology
 
 | Area | Tools |
-| :--- | :--- |
-| Languages | Python · C# · JavaScript · TypeScript · SQL |
-| AI & data | PyTorch · scikit-learn · pandas |
-| Backend & web | ASP.NET Core · FastAPI · React · Cloudflare Workers |
-| Databases | PostgreSQL · SQL Server · Supabase |
-| Engineering | Git · GitHub Actions · Testing · REST APIs |
+| :-- | :-- |
+| Languages | C# · JavaScript · TypeScript · Python · SQL · Rust |
+| Backend | ASP.NET Core · Node.js · Express · FastAPI · REST · gRPC |
+| Frontend | React · React Native · Expo |
+| Data | PostgreSQL · SQL Server · Redis · MinIO/S3 |
+| Applied AI/ML | PyTorch · scikit-learn · pandas |
+| Engineering | Git · GitHub Actions · Docker · Linux · Automated tests |
 
+**Connect:** [LinkedIn](https://www.linkedin.com/in/yavuzselimyilmaz/)
